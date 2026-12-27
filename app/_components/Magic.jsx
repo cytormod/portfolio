@@ -1,10 +1,10 @@
 'use client';
-import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import snaffler from '@/art/snaffler.webp';
+import Snaffler from './Snaffler';
 import { articles } from '@/app/_lib/articles';
 import { flipLight } from '@/app/_lib/light';
+import { gold } from '@/app/_lib/sounds';
 
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const glow = () => document.documentElement.dataset.mode === 'lumos' ? '#a86a12' : '#a9f5dc';
@@ -47,16 +47,9 @@ function useWand(ref) {
 
 export default function Magic() {
   const router = useRouter();
-  const canvas = useRef(null), thief = useRef(null), seen = useRef(new Set());
+  const canvas = useRef(null), creature = useRef(null), seen = useRef(new Set());
   const spark = useWand(canvas);
   const [toast, setToast] = useState(null);
-  const [out, setOut] = useState(false);
-  const run = useRef({ timer: 0, right: true, asleep: false, dash: null });
-
-  const plan = useCallback(ms => {
-    clearTimeout(run.current.timer);
-    if (!run.current.asleep) run.current.timer = setTimeout(() => setOut(true), ms);
-  }, []);
 
   const shown = toast?.id;
   useEffect(() => {
@@ -66,53 +59,29 @@ export default function Magic() {
   }, [shown]); // eslint-disable-line react-hooks/exhaustive-deps
   const say = useCallback(t => setToast({ ...t, id: Date.now() }), []);
 
-  useEffect(() => { plan(6000); const r = run.current; return () => clearTimeout(r.timer); }, [plan]);
-
-  // Walk across the bottom of the window, then plan the next trip.
-  useEffect(() => {
-    if (!out) return;
-    const el = thief.current, r = run.current, w = el.offsetWidth;
-    if (calm()) { el.style.transform = `translateX(${innerWidth - w - 16}px)`; return; }
-    const dash = r.dash; // set by "Revelio" after a catch: carry on from that spot at double speed, once
-    r.dash = null;
-    const right = dash ? dash.right : r.right;
-    const from = dash ? dash.x : right ? -w : innerWidth, to = right ? innerWidth : -w;
-    el.style.setProperty('--flip', right ? 1 : -1);
-    r.right = !right;
-    const speed = (innerWidth + w) / Math.max(8000, innerWidth * 9) * (dash ? 2 : 1); // px per ms
-    const walk = el.animate([{ transform: `translateX(${from}px)` }, { transform: `translateX(${to}px)` }], { duration: Math.abs(to - from) / speed, fill: 'both' });
-    walk.onfinish = () => { setOut(false); plan(1000); };
-    return () => { walk.onfinish = null; walk.cancel(); };
-  }, [out, plan]);
-
-  function caught() {
-    const b = thief.current.getBoundingClientRect();
+  // Wherever the Snaffler is caught, the message shows at the bottom of the window.
+  const caught = useCallback((box, right) => {
     if (seen.current.size === articles.length) seen.current.clear();
     const left = articles.filter(a => !seen.current.has(a.slug)), found = left[Math.floor(Math.random() * left.length)];
     seen.current.add(found.slug);
-    spark.current(b.left + b.width / 2, b.top + 20, 60, 6, '#e8b94f');
-    setOut(false);
-    say({ article: found, ms: 14000, x: b.left, right: !run.current.right });
-    plan(30000);
-  }
+    spark.current(box.left + box.width / 2, box.top + box.height / 2, 60, 6, '#e8b94f');
+    gold(9);
+    say({ article: found, ms: 14000, x: box.left, right });
+  }, [say, spark]);
   function revelio() {
-    if (!out) run.current.dash = { x: toast.x, right: toast.right };
-    clearTimeout(run.current.timer);
+    creature.current.dash(toast.x, toast.right);
     setToast(null);
-    setOut(true);
   }
   function sleep() {
-    run.current.asleep = true;
-    clearTimeout(run.current.timer);
-    setOut(false);
-    say({ text: 'The Snaffler is curled up in the case. Type “revelio” to wake it.' });
+    creature.current.sleep();
+    say({ text: 'The Snaffler is curled up in the case. Cast “Revelio” to wake it.' });
   }
 
   useEffect(() => {
     const spells = {
       lumos() { flipLight('lumos'); say({ text: 'Lumos. The whole scene is lit.' }); },
       nox() { flipLight('nox'); say({ text: 'Nox. Only your wand gives light now.' }); },
-      revelio() { run.current.asleep = false; clearTimeout(run.current.timer); setOut(true); },
+      revelio() { creature.current.wake(); },
       accio() { router.push('/contact#cv'); say({ text: 'Accio CV. Both versions are on this page.' }); },
     };
     const doSpell = s => { spark.current(innerWidth / 2, innerHeight / 2, 70, 7); spells[s](); };
@@ -130,11 +99,7 @@ export default function Magic() {
 
   return <>
     <canvas id="wand" ref={canvas} aria-hidden="true" />
-    {out && (
-      <button id="thief" ref={thief} type="button" onClick={caught} aria-label="Catch the Gilt Snaffler and see which article it took">
-        <Image src={snaffler} alt="" width={148} height={73} />
-      </button>
-    )}
+    <Snaffler ref={creature} onCatch={caught} />
     <div id="toast" role="status" className={toast ? 'on' : ''}>
       {toast?.text}
       {toast?.article && <>
