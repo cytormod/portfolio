@@ -54,6 +54,8 @@ nav .in{display:flex;align-items:center;gap:0 26px;min-height:60px}
 nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 nav .name{font:24px var(--f-display);margin-right:auto}
 nav .links-row{display:flex;gap:24px}
+#sound{display:grid;place-items:center;width:44px;height:44px;margin-right:-14px;padding:0;border:0;border-radius:50%;background:none;color:var(--brass)}
+#sound:hover{background:#dcae5533}
 nav .links-row a{border-bottom:2px solid transparent;border-top:2px solid transparent}
 nav .links-row a:hover{border-bottom-color:#8a7440}
 nav .links-row a[aria-current]{border-bottom-color:var(--brass)}

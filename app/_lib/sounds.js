@@ -2,18 +2,36 @@
 // Browsers only allow sound after the visitor has clicked or typed, so it stays silent until then.
 let cx = null, out = null;
 
-export const soundOn = () => { try { return localStorage.getItem('sound') !== 'off'; } catch { return true; } };
+let muted = false; // kept here too, in case the browser blocks storage
+
+export function soundOn() {
+  try { muted = localStorage.getItem('sound') === 'off'; } catch {}
+  return !muted;
+}
+export function unlockSound() {
+  if (!soundOn() || !window.AudioContext) return;
+  if (!cx) {
+    cx = new AudioContext();
+    out = new GainNode(cx, { gain: .5 });
+    out.connect(cx.destination);
+  }
+  if (cx.state === 'suspended') cx.resume();
+}
+// Off closes the audio itself, so anything still playing stops at once.
+function silence() { cx?.close(); cx = out = null; }
+
 export function setSound(on) {
+  muted = !on;
   try { localStorage.setItem('sound', on ? 'on' : 'off'); } catch {}
+  if (on) unlockSound(); else silence();
   window.dispatchEvent(new Event('soundchange'));
 }
-export const watchSound = fn => { addEventListener('soundchange', fn); return () => removeEventListener('soundchange', fn); };
-
-export function unlockSound() {
-  if (cx || !window.AudioContext) return;
-  cx = new AudioContext();
-  out = new GainNode(cx, { gain: .5 });
-  out.connect(cx.destination);
+// Also follows the switch when it is used in another open tab.
+export function watchSound(fn) {
+  const other = e => { if (e.key === 'sound') { if (!soundOn()) silence(); fn(); } };
+  addEventListener('soundchange', fn);
+  addEventListener('storage', other);
+  return () => { removeEventListener('soundchange', fn); removeEventListener('storage', other); };
 }
 const ready = () => cx && soundOn() && !document.hidden;
 

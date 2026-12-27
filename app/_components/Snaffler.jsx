@@ -45,7 +45,7 @@ export default function Snaffler({ ref, onCatch }) {
     const wake = ['pointerdown', 'keydown'];
     addEventListener('pointermove', move, { passive: true });
     document.documentElement.addEventListener('pointerleave', gone);
-    wake.forEach(w => addEventListener(w, unlockSound, { once: true }));
+    wake.forEach(w => addEventListener(w, unlockSound));
     return () => { removeEventListener('pointermove', move); document.documentElement.removeEventListener('pointerleave', gone); wake.forEach(w => removeEventListener(w, unlockSound)); };
   }, []);
 
