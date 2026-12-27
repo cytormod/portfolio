@@ -51,7 +51,7 @@ export default function Magic() {
   const spark = useWand(canvas);
   const [toast, setToast] = useState(null);
   const [out, setOut] = useState(false);
-  const run = useRef({ timer: 0, right: true, asleep: false });
+  const run = useRef({ timer: 0, right: true, asleep: false, dash: null });
 
   const plan = useCallback(ms => {
     clearTimeout(run.current.timer);
@@ -73,11 +73,15 @@ export default function Magic() {
     if (!out) return;
     const el = thief.current, r = run.current, w = el.offsetWidth;
     if (calm()) { el.style.transform = `translateX(${innerWidth - w - 16}px)`; return; }
-    const from = r.right ? -w : innerWidth, to = r.right ? innerWidth : -w;
-    el.style.setProperty('--flip', r.right ? 1 : -1);
-    r.right = !r.right;
-    const walk = el.animate([{ transform: `translateX(${from}px)` }, { transform: `translateX(${to}px)` }], { duration: Math.max(8000, innerWidth * 9), fill: 'both' });
-    walk.onfinish = () => { setOut(false); plan(24000); };
+    const dash = r.dash; // set by "Revelio" after a catch: carry on from that spot at double speed, once
+    r.dash = null;
+    const right = dash ? dash.right : r.right;
+    const from = dash ? dash.x : right ? -w : innerWidth, to = right ? innerWidth : -w;
+    el.style.setProperty('--flip', right ? 1 : -1);
+    r.right = !right;
+    const speed = (innerWidth + w) / Math.max(8000, innerWidth * 9) * (dash ? 2 : 1); // px per ms
+    const walk = el.animate([{ transform: `translateX(${from}px)` }, { transform: `translateX(${to}px)` }], { duration: Math.abs(to - from) / speed, fill: 'both' });
+    walk.onfinish = () => { setOut(false); plan(1000); };
     return () => { walk.onfinish = null; walk.cancel(); };
   }, [out, plan]);
 
@@ -88,8 +92,14 @@ export default function Magic() {
     seen.current.add(found.slug);
     spark.current(b.left + b.width / 2, b.top + 20, 60, 6, '#e8b94f');
     setOut(false);
-    say({ article: found, ms: 14000 });
+    say({ article: found, ms: 14000, x: b.left, right: !run.current.right });
     plan(30000);
+  }
+  function revelio() {
+    if (!out) run.current.dash = { x: toast.x, right: toast.right };
+    clearTimeout(run.current.timer);
+    setToast(null);
+    setOut(true);
   }
   function sleep() {
     run.current.asleep = true;
@@ -129,6 +139,7 @@ export default function Magic() {
       {toast?.text}
       {toast?.article && <>
         <b>Caught!</b> It had pocketed an article: <a href={toast.article.url}>{toast.article.title}</a>
+        <button type="button" onClick={revelio}>Revelio</button>
         <button type="button" onClick={sleep}>Let it sleep</button>
       </>}
     </div>
