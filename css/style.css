@@ -186,6 +186,11 @@ footer .pills{margin-top:0}
   html{scroll-padding-top:108px}
 }
 @media(min-width:1001px){nav .links-row{display:flex;gap:22px}}
+@media(min-width:1001px){
+  .hero .open{height:auto;width:min(760px,52vw,calc((100svh - 61px)*.96))}
+  .hero .say{max-width:min(560px,42vw)}
+  .hero h1{white-space:nowrap}
+}
 @media(max-width:760px){
   body{font-size:17px}
   .facts ul{grid-template-columns:repeat(2,minmax(0,1fr))}
