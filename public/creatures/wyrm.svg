@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320"><defs><linearGradient id="goldG" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f4d583"/><stop offset="1" stop-color="#c08a2c"/></linearGradient><linearGradient id="wyrmG" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2f8a7c"/><stop offset="1" stop-color="#15504f"/></linearGradient></defs><ellipse cx="200" cy="294" rx="182" ry="20" fill="#0002"/>
+  <path d="M30 292c22-44 74-66 172-66s148 24 168 66Z" fill="url(#goldG)"/>
+  <g fill="#f6dc93" stroke="#a87420" stroke-width="3"><ellipse cx="70" cy="280" rx="24" ry="9"/><ellipse cx="124" cy="288" rx="26" ry="9"/><ellipse cx="330" cy="282" rx="26" ry="9"/><ellipse cx="276" cy="290" rx="26" ry="9"/><ellipse cx="198" cy="288" rx="26" ry="9"/><ellipse cx="108" cy="262" rx="20" ry="8"/><ellipse cx="302" cy="262" rx="22" ry="8"/></g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M330 236c34-10 46-40 28-62" stroke="#15504f" stroke-width="15"/>
+    <path d="M96 238c60 26 190 24 232-4" stroke="#15504f" stroke-width="50"/>
+    <path d="M96 230c60 26 190 24 232-4" stroke="url(#wyrmG)" stroke-width="42"/>
+    <path d="M324 218c-10-44-168-46-198-14" stroke="#15504f" stroke-width="46"/>
+    <path d="M322 212c-10-44-168-46-198-14" stroke="#2f8a7c" stroke-width="37"/>
+    <path d="M128 198c0-40 78-34 88-72 4-20-8-34-24-42" stroke="#15504f" stroke-width="42"/>
+    <path d="M124 194c0-40 78-34 88-72 4-20-8-34-24-42" stroke="#37998a" stroke-width="33"/>
+    <path d="M140 188c14-26 74-28 84-64" stroke="#e8d59c" stroke-width="8" stroke-dasharray="2 13"/>
+    <path d="M150 238c50 12 120 10 160-4M160 192c40-14 100-10 136 6" stroke="#8fd3bd" stroke-width="5" stroke-dasharray="1 16"/>
+  </g>
+  <path d="M356 178l26-24-4 34Z" fill="#c2542f"/>
+  <path d="M212 62c-20-26-66-30-100-6-20 14-42 14-52 26 10 22 48 28 80 24 34 14 68 2 72-44Z" fill="#37998a"/>
+  <path d="M60 82c10 22 48 28 80 24 34 14 68 2 72-44-24 38-88 36-152 20Z" fill="#15504f"/>
+  <path d="M192 52c4-24 20-38 42-40-12 14-14 30-20 48ZM168 42c0-18 10-30 26-36-6 12-6 24-8 36Z" fill="#e8d59c"/>
+  <circle cx="142" cy="60" r="11" fill="#f6dc93"/><path d="M142 50c6 6 6 14 0 20-6-6-6-14 0-20Z" fill="#1a1a16"/>
+  <circle cx="74" cy="76" r="3.5" fill="#0c2f30"/></svg>

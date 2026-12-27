@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320"><defs><linearGradient id="newtG" x1="0" x2="1"><stop offset=".42" stop-color="#3a7d5c"/><stop offset=".58" stop-color="#c2542f"/></linearGradient></defs><ellipse cx="204" cy="268" rx="170" ry="18" fill="#0002"/>
+  <g stroke-linecap="round" fill="none">
+    <path d="M122 214l-26 44h-20M160 226l8 38h22" stroke="#2a5f45" stroke-width="19"/>
+    <path d="M250 218l-10 42h22M296 204l28 48h20" stroke="#94391d" stroke-width="19"/>
+    <path d="M46 152c-14 52 22 74 72 58 60-22 96 20 146 10 30-6 40-28 48-52" stroke="url(#newtG)" stroke-width="54"/>
+    <path d="M46 152c-14 52 22 74 72 58" stroke="#3a7d5c" stroke-width="30"/>
+    <path d="M56 194c18 16 40 14 66 2 50-22 84 6 118 6" stroke="#86bf8f" stroke-width="7" stroke-dasharray="1 17"/>
+  </g>
+  <path d="M206 190l14-24 13 24 14-26 13 24 15-28 9 28Z" fill="#e58a4c"/>
+  <path d="M282 170c-8-42 18-74 56-72 34 2 54 28 50 52-4 30-34 46-66 44-20 0-36-8-40-24Z" fill="#c2542f"/>
+  <path d="M388 150c-4 30-34 46-66 44-20 0-36-8-40-24 36 10 72 4 106-20Z" fill="#94391d"/>
+  <path d="M300 112l-12-30 28 16ZM326 98l2-34 22 32Z" fill="#e58a4c"/>
+  <circle cx="340" cy="130" r="13" fill="#f6dc93"/><path d="M340 119c6 6 6 16 0 22-6-6-6-16 0-22Z" fill="#1a1a16"/>
+  <g font-family="monospace" font-weight="700" font-size="25" fill="#54431f"><text x="50" y="116">def</text><text x="100" y="82">yield</text><text x="196" y="120">fn</text><text x="222" y="64">auto&amp;</text></g>
+  <path d="M168 98h22m-8-8 9 8-9 8" stroke="#54431f" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
