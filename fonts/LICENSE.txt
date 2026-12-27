@@ -1,0 +1,1 @@
+Linux Libertine Display, Linux Libertine Italic and Linux Biolinum, by Philipp H. Poll and the Libertine Open Fonts Project (subset to Latin). Licensed under the SIL Open Font License 1.1 and the GPL with font exception: https://openfontlicense.org
