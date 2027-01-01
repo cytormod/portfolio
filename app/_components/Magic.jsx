@@ -8,12 +8,14 @@ import { gold } from '@/app/_lib/sounds';
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const glow = () => document.documentElement.dataset.mode === 'lumos' ? '#a86a12' : '#a9f5dc';
 
-/* Wand sparks on one canvas. Returns spark(x, y, count, power, colour). */
+const TYPING = 'textarea,input:not([type=checkbox],[type=file])', CLICK = 'a,button,select,summary,label,input,[role=button]';
+
+/* Wand sparks on one canvas, and the star that stands in for the mouse pointer. Returns spark(x, y, count, power, colour). */
 function useWand(ref) {
   const spark = useRef(() => {});
   useEffect(() => {
     const cv = ref.current, cx = cv.getContext('2d');
-    let sparks = [], frame = 0;
+    let sparks = [], frame = 0, star = null;
     const fit = () => { const d = Math.min(devicePixelRatio || 1, 2); cv.width = innerWidth * d; cv.height = innerHeight * d; cx.setTransform(d, 0, 0, d, 0, 0); };
     const tick = () => {
       cx.clearRect(0, 0, innerWidth, innerHeight);
@@ -24,6 +26,15 @@ function useWand(ref) {
         cx.beginPath(); cx.arc(p.x, p.y, p.r * p.life + .3, 0, 6.283); cx.fill();
       }
       cx.globalAlpha = 1;
+      if (star) {
+        // Light fill with a dark edge, so it shows on both the night and the parchment pages.
+        const R = star.big ? 15 : 10, q = R * .22;
+        cx.beginPath();
+        for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, d = i % 2 ? q * 1.4 : R; cx.lineTo(star.x + Math.cos(a) * d, star.y + Math.sin(a) * d); }
+        cx.closePath();
+        cx.lineJoin = 'round'; cx.lineWidth = 3; cx.strokeStyle = '#071513'; cx.stroke();
+        cx.fillStyle = '#ffe9a8'; cx.fill();
+      }
       frame = sparks.length ? requestAnimationFrame(tick) : 0;
     };
     spark.current = (x, y, n, power, colour = glow()) => {
@@ -35,11 +46,20 @@ function useWand(ref) {
       sparks = sparks.slice(-260);
       frame ||= requestAnimationFrame(tick);
     };
-    const move = e => { if (e.pointerType === 'mouse') spark.current(e.clientX, e.clientY, 1, .7); };
+    const hide = on => document.documentElement.classList.toggle('star', on);
+    const move = e => {
+      const on = e.pointerType === 'mouse' && !calm();
+      hide(on);
+      star = on && !e.target.closest?.(TYPING) ? { x: e.clientX, y: e.clientY, big: !!e.target.closest?.(CLICK) } : null;
+      if (on) spark.current(e.clientX, e.clientY, 1, .7);
+      frame ||= requestAnimationFrame(tick);
+    };
+    const leave = () => { star = null; frame ||= requestAnimationFrame(tick); };
     fit();
     addEventListener('resize', fit);
     addEventListener('pointermove', move, { passive: true });
-    return () => { cancelAnimationFrame(frame); removeEventListener('resize', fit); removeEventListener('pointermove', move); };
+    document.documentElement.addEventListener('pointerleave', leave);
+    return () => { cancelAnimationFrame(frame); removeEventListener('resize', fit); removeEventListener('pointermove', move); document.documentElement.removeEventListener('pointerleave', leave); hide(false); };
   }, [ref]);
   return spark;
 }
@@ -62,6 +82,7 @@ export default function Magic({ articles }) {
   const caught = useCallback((box, right) => {
     if (seen.current.size === articles.length) seen.current.clear();
     const left = articles.filter(a => !seen.current.has(a.url)), found = left[Math.floor(Math.random() * left.length)];
+    if (!found) return;
     seen.current.add(found.url);
     spark.current(box.left + box.width / 2, box.top + box.height / 2, 60, 6, '#e8b94f');
     gold(9);

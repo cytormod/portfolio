@@ -224,7 +224,9 @@ footer .in{border-top:1px solid var(--line);padding-top:22px;display:flex;flex-w
 footer .pills{margin-top:0;align-items:flex-start}
 
 /* Wand, creature, toast */
-#wand{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+#wand{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99}
+/* Set by Magic.jsx for a mouse only. Text boxes keep their typing cursor. */
+.star,.star :not(textarea,input:not([type=checkbox],[type=file])){cursor:none!important}
 /* #burrow is the edge the creature comes out from: it cuts off whatever is still behind it. */
 #burrow{position:absolute;width:148px;height:73px;z-index:30;pointer-events:none}
 #burrow.fixed{position:fixed}
