@@ -2,18 +2,17 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useSyncExternalStore } from 'react';
-import { nav } from '@/app/_lib/site';
 import { flipLight } from '@/app/_lib/light';
 import { setSound, soundOn, watchSound } from '@/app/_lib/sounds';
 
-export default function Nav() {
+export default function Nav({ name, nav }) {
   const path = usePathname();
   const sound = useSyncExternalStore(watchSound, soundOn, () => true);
   const soundLabel = sound ? 'Turn sound off' : 'Turn sound on';
   return (
     <nav aria-label="Main">
       <div className="in">
-        <Link className="name" href="/">Sahil Gopani</Link>
+        <Link className="name" href="/">{name}</Link>
         <div className="links-row">
           {nav.map(([href, label]) => (
             <Link key={href} href={href} aria-current={path === href ? 'page' : path.startsWith(`${href}/`) ? 'true' : undefined}>{label}</Link>

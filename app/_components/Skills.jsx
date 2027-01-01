@@ -3,14 +3,14 @@ import Link from 'next/link';
 import { useState } from 'react';
 
 export default function Skills({ groups, evidence }) {
-  const [pick, setPick] = useState('LangChain');
+  const [pick, setPick] = useState(groups[0].skills[0].name);
   const e = evidence[pick];
   const none = !e.jobs.length && !e.projects.length && !e.articles.length;
   return (
     <div className="kit">
       <div className="case"><div className="pockets">
         {groups.map(g => (
-          <section key={g.title} className={`pocket${g.wide ? ' w' : ''}${g.full ? ' full' : ''}`}>
+          <section key={g.title} className={`pocket${g.size === 'Half' ? ' w' : ''}${g.size === 'Full width' ? ' full' : ''}`}>
             <h2>{g.title}</h2>
             <p>{g.note}</p>
             <ul>{g.skills.map(({ name, paid }) => (

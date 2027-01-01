@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import Hero from '../_components/Hero';
 import Plate from '../_components/Plate';
-import { projects } from '../_lib/projects';
+import { count, profile, projects } from '../_lib/site';
 import art from '@/art/projects.webp';
 
-export const metadata = { title: 'Projects', description: 'Six AI projects by Sahil Gopani: a RAG assistant, a published training dataset, tool-calling agents, a code porter and more.', alternates: { canonical: '/projects' } };
+export const metadata = { title: 'Projects', description: `${count(projects.length)} AI projects by ${profile.name}: ${projects.slice(0, 4).map(p => p.title).join(', ')}.`.replace(/^./, c => c.toUpperCase()), alternates: { canonical: '/projects' } };
 const LIGHT = [72, 52];
 
 export default function Projects() {
@@ -18,7 +18,7 @@ export default function Projects() {
           <li key={p.slug}>
             <Plate project={p} />
             <h2><Link href={`/projects/${p.slug}`}>{p.title}</Link></h2>
-            <p className="beast-name">{p.beast}. {p.habit}</p>
+            <p className="beast-name">{p.beast && `${p.beast}. `}{p.habit}</p>
             <p>{p.short}</p>
           </li>
         ))}

@@ -1,9 +1,10 @@
 import Image from 'next/image';
 import Skills from '../_components/Skills';
-import { groups, evidence, clean, isPaid } from '../_lib/skills';
+import { groups, evidence } from '../_lib/skills';
+import { profile } from '../_lib/site';
 import art from '@/art/skills.webp';
 
-export const metadata = { title: 'Skills', description: 'Tools Sahil Gopani works with, from LangChain and RAG evaluation to PHP and SQL, each linked to the job, project or article where it was used.', alternates: { canonical: '/skills' } };
+export const metadata = { title: 'Skills', description: `Tools ${profile.name} works with, each linked to the job, project or article where it was used.`, alternates: { canonical: '/skills' } };
 
 export default function Page() {
   return (
@@ -15,7 +16,7 @@ export default function Page() {
         </div>
         <Image src={art} alt="" placeholder="blur" sizes="(max-width:760px) 100vw, 420px" preload />
       </header>
-      <Skills evidence={evidence} groups={groups.map(g => ({ ...g, skills: g.skills.map(s => ({ name: clean(s), paid: isPaid(s) })) }))} />
+      <Skills evidence={evidence} groups={groups} />
     </div></section>
   );
 }

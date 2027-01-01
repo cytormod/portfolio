@@ -1,0 +1,33 @@
+.adm form{display:block;margin:0}
+.adm .signin{display:grid;gap:18px;max-width:380px;margin-top:28px}
+.adm .signin label{display:grid;gap:6px}
+.adm .signin .btn{justify-self:start}
+.adm input:not([type=checkbox]),.adm textarea,.adm select{width:100%;min-height:46px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--deep);color:var(--fg);font:inherit;flex:1}
+.adm textarea{resize:vertical;line-height:1.45}
+.adm input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--brass)}
+.adm small{color:var(--soft);font-size:15px}
+.adm .gaps{margin:20px 0;display:grid;gap:10px}
+.adm .pills{margin-top:28px}
+.adm .panel{border:0;padding:0;margin:36px 0 0;max-width:820px}
+.adm .rows{margin:20px 0;border-top:1px solid var(--line)}
+.adm .rows>li{border-bottom:1px solid var(--line)}
+.adm .bar{display:flex;align-items:center;gap:4px}
+.adm .bar button{min-height:48px;padding:6px 10px;border:0;background:none;color:var(--soft);font-size:16px}
+.adm .bar button:hover:not(:disabled){color:var(--fg);text-decoration:underline}
+.adm .bar button:disabled{opacity:.35;cursor:default}
+.adm .bar .name{flex:1;text-align:left;padding-left:0;color:var(--fg);font-weight:700;font-size:18px;overflow-wrap:anywhere}
+.adm .inside,.adm .panel>.field{margin-bottom:20px}
+.adm .inside{display:grid;gap:20px;padding:8px 0 28px}
+.adm .field{display:grid;gap:6px}
+.adm .side{display:flex;flex-wrap:wrap;gap:10px}
+.adm .side input{flex:1 1 220px}
+.adm .tick,.adm .pick label{display:flex;gap:12px;align-items:center;min-height:44px}
+.adm .pick summary{cursor:pointer;min-height:44px;padding-top:8px}
+.adm .pick div{max-height:320px;overflow:auto;border:1px solid var(--line);border-radius:6px;padding:6px 14px}
+.adm .panel>.btn{margin-top:18px}
+.adm .nested{border-left:3px solid var(--brass);padding-left:18px}
+.adm .nested h3{font:700 18px var(--f-sans)}
+.adm .shot{width:min(300px,100%);aspect-ratio:5/4;object-fit:cover;border-radius:6px;background:var(--page2)}
+.adm .savebar{position:sticky;bottom:0;z-index:31;display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:36px;padding:14px 0;background:var(--bg);border-top:1px solid var(--line)}
+.adm .savebar .btn:disabled{opacity:.5;cursor:default}
+@media(max-width:560px){.adm .bar{flex-wrap:wrap}.adm .bar .name{flex-basis:100%}}

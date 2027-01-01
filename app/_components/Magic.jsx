@@ -2,7 +2,6 @@
 import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Snaffler from './Snaffler';
-import { articles } from '@/app/_lib/articles';
 import { flipLight } from '@/app/_lib/light';
 import { gold } from '@/app/_lib/sounds';
 
@@ -45,7 +44,7 @@ function useWand(ref) {
   return spark;
 }
 
-export default function Magic() {
+export default function Magic({ articles }) {
   const router = useRouter();
   const canvas = useRef(null), creature = useRef(null), seen = useRef(new Set());
   const spark = useWand(canvas);
@@ -62,12 +61,12 @@ export default function Magic() {
   // Wherever the Snaffler is caught, the message shows at the bottom of the window.
   const caught = useCallback((box, right) => {
     if (seen.current.size === articles.length) seen.current.clear();
-    const left = articles.filter(a => !seen.current.has(a.slug)), found = left[Math.floor(Math.random() * left.length)];
-    seen.current.add(found.slug);
+    const left = articles.filter(a => !seen.current.has(a.url)), found = left[Math.floor(Math.random() * left.length)];
+    seen.current.add(found.url);
     spark.current(box.left + box.width / 2, box.top + box.height / 2, 60, 6, '#e8b94f');
     gold(9);
     say({ article: found, ms: 14000, x: box.left, right });
-  }, [say, spark]);
+  }, [articles, say, spark]);
   function revelio() {
     creature.current.dash(toast.x, toast.right);
     setToast(null);

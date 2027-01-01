@@ -1,5 +1,5 @@
-import { site } from './_lib/site';
+import { url } from './_lib/site';
 
 export default function robots() {
-  return { rules: { userAgent: '*', allow: '/' }, sitemap: `${site.url}/sitemap.xml` };
+  return { rules: { userAgent: '*', allow: '/' }, sitemap: `${url}/sitemap.xml` };
 }

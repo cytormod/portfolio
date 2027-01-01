@@ -102,7 +102,7 @@ nav .links-row a[aria-current]{border-bottom-color:var(--brass)}
 .parchment{background:var(--page);color:var(--ink)}
 .parchment .lead{color:var(--ink2)}
 .plate{background:var(--page2);border-radius:6px;padding:10px 10px 14px}
-.plate img{display:block;width:100%;height:auto;mix-blend-mode:multiply;filter:grayscale(1) sepia(.75) contrast(1.05);transition:filter .5s}
+.plate img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;mix-blend-mode:multiply;filter:grayscale(1) sepia(.75) contrast(1.05);transition:filter .5s}
 .guide li:hover img,.guide li:focus-within img,[data-mode=lumos] .plate img{filter:none}
 .plate figcaption{font:italic 19px/1.35 var(--f-hand);text-align:center;color:var(--ink2);padding:8px 12px 0}
 .guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:52px 36px}
@@ -164,14 +164,21 @@ nav .links-row a[aria-current]{border-bottom-color:var(--brass)}
 .proof li a{display:inline-block;padding:3px 0;line-height:1.4}
 
 /* Experience */
-.map{display:block;width:100%;height:auto;background:var(--page2);border-radius:6px}
-.map .grid{stroke:var(--rule);stroke-width:1;opacity:.55;fill:none}
+.map{display:block;width:100%;height:auto;background:#bccab0;border:3px solid var(--rule);border-radius:6px}
+.map .land{fill:#ecdfb9;stroke:#7d6a3c;stroke-width:1.2;stroke-linejoin:round}
+.map .lake{fill:#bccab0;stroke:#7d6a3c;stroke-width:.8}
+.map .border{fill:none;stroke:#8f7a48;stroke-width:1;stroke-dasharray:5 3}
+.map .country{font:italic 18px var(--f-hand);fill:#6b5629;text-anchor:middle}
+.map .grid{stroke:var(--rule);stroke-width:1;opacity:.5;fill:none}
 .map .deg{font:15px var(--f-sans);fill:var(--ink2)}
 .map .route{stroke:#8c2f24;stroke-width:4;stroke-dasharray:3 13;stroke-linecap:round;fill:none}
-.map .place{font:30px var(--f-display);fill:var(--ink)}
+.map .place{font:30px var(--f-display);fill:#22190f;stroke:#ecdfb9;stroke-width:5;paint-order:stroke;stroke-linejoin:round}
 .pin{cursor:pointer}
-.pin circle{fill:#8c2f24;stroke:var(--page2);stroke-width:4}
-.pin.on circle{fill:#0f5a5c;r:15px}
+.pin circle{fill:#8c2f24;stroke:#f4e9c9;stroke-width:3}
+.pin.on circle{fill:#0f5a5c;r:12px}
+.deeds{display:grid;gap:14px;margin-top:24px;font:24px/1.35 var(--f-display)}
+.deeds li::first-letter{text-transform:uppercase}
+.deeds a{text-decoration-color:var(--brass)}
 .stops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px clamp(24px,4vw,56px);margin-top:30px}
 .stops>li{padding:22px 0 6px;border-top:3px solid var(--rule)}
 .stops>li.on{border-top-color:#0f5a5c}
@@ -272,7 +279,7 @@ footer .pills{margin-top:0;align-items:flex-start}
   .left .plate{position:static}
   .opening img{order:-1}
   .pocket,.pocket.w{grid-column:1/-1}
-  .map .place{font-size:44px}.map .deg{display:none}.pin circle{r:17px}
+  .map .place{font-size:42px}.map .deg,.map .country{display:none}.pin circle{r:14px}
   .entry dl div{grid-template-columns:minmax(0,1fr);gap:0}
 }
 @media(max-width:420px){nav .links-row a{font-size:16px}form{flex-direction:column}form .btn{justify-content:center}form input{flex:none}}

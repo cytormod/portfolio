@@ -1,12 +1,12 @@
 'use client';
 import { useState } from 'react';
-import { articles, topics, shortDate } from '@/app/_lib/articles';
+import { shortDate } from '@/app/_lib/dates';
 
 export function ArticleRows({ rows }) {
   return (
     <ul className="articles">
       {rows.map(a => (
-        <li key={a.slug}>
+        <li key={a.url}>
           <a href={a.url}><b>{a.title}</b><span>{a.note}</span></a>
           <time dateTime={a.date}>{shortDate(a.date)}</time>
         </li>
@@ -15,7 +15,8 @@ export function ArticleRows({ rows }) {
   );
 }
 
-export default function Articles() {
+export default function Articles({ articles }) {
+  const topics = ['All', ...new Set(articles.map(a => a.topic))];
   const [topic, setTopic] = useState('All');
   return <>
     <div className="pills" role="group" aria-label="Filter by topic">

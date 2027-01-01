@@ -1,0 +1,1050 @@
+{
+  "profile": {
+    "name": "Sahil Gopani",
+    "role": "AI engineer and software developer",
+    "intro": "I build retrieval systems and LLM applications, on top of more than three years of shipping PHP, Python and JavaScript. I’m also studying for an MSc in Artificial Intelligence at BTU Cottbus-Senftenberg.",
+    "summary": "Sahil Gopani is an AI engineer and software developer in Cottbus, Germany. RAG pipelines with LangChain, LLM applications, dataset curation, and more than three years of PHP, Python and JavaScript.",
+    "email": "sahil.gopani1502@gmail.com",
+    "location": "Cottbus, Germany",
+    "looking": "I’d like to hear about AI engineering and software development roles.",
+    "blog": "https://cytor.substack.com/",
+    "cvEn": "/cv/Sahil_Gopani_CV_EN.pdf",
+    "cvDe": "/cv/Sahil_Gopani_CV_DE.pdf"
+  },
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sahil-gopani-0926502bb/",
+      "kind": "Website"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/cytormod",
+      "kind": "Website"
+    },
+    {
+      "label": "Substack",
+      "url": "https://cytor.substack.com/",
+      "kind": "Website"
+    },
+    {
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/cytor",
+      "kind": "Website"
+    }
+  ],
+  "achievements": [
+    {
+      "before": "published",
+      "highlight": "820,000 product records",
+      "after": "as a training dataset",
+      "url": "/projects/product-price-dataset",
+      "home": true
+    },
+    {
+      "before": "put around",
+      "highlight": "500 rates and tariffs",
+      "after": "in place across Europe at nextbike",
+      "url": "/experience",
+      "home": true
+    },
+    {
+      "before": "written",
+      "highlight": "{articles} articles",
+      "after": "on AI engineering",
+      "url": "/journal",
+      "home": true
+    }
+  ],
+  "articles": [
+    {
+      "title": "Week 5: Understanding RAG, from fundamentals to advanced techniques",
+      "url": "https://cytor.substack.com/p/week-5-of-ai-engineering-understanding",
+      "date": "2026-12-23",
+      "topic": "RAG",
+      "note": "A one-page guide to the whole RAG week: embeddings, LangChain, evaluation and advanced retrieval."
+    },
+    {
+      "title": "Advanced RAG, part 2: agentic retrieval and production engineering",
+      "url": "https://cytor.substack.com/p/week-5-day-5-part-2-advanced-rag",
+      "date": "2026-12-23",
+      "topic": "RAG",
+      "note": "Query expansion, re-ranking, hierarchical RAG, graph RAG and agentic RAG, plus retries and reliability in production."
+    },
+    {
+      "title": "Advanced RAG, part 1: architecture and engineering decisions",
+      "url": "https://cytor.substack.com/p/week-5-day-5-part-1-advanced-rag",
+      "date": "2026-12-22",
+      "topic": "RAG",
+      "note": "Chunking and encoder experiments, LLM-made chunks, and why it retrieves 20 candidates before choosing 10."
+    },
+    {
+      "title": "Evaluating RAG systems: from working demos to measurable performance",
+      "url": "https://cytor.substack.com/p/week-5-day-4-evaluating-rag-systems",
+      "date": "2026-12-22",
+      "topic": "RAG",
+      "note": "Golden test sets, MRR, nDCG, recall and precision at K, keyword coverage and LLM-as-a-judge."
+    },
+    {
+      "title": "Building a complete RAG pipeline with LangChain",
+      "url": "https://cytor.substack.com/p/week-5-day-3-building-a-complete",
+      "date": "2026-12-22",
+      "topic": "RAG",
+      "note": "Ingest, chunk, embed and store in Chroma, then a LangChain retriever and LLM that answer from the context."
+    },
+    {
+      "title": "Vector embeddings, vector databases and LangChain",
+      "url": "https://cytor.substack.com/p/week-5-day-2-vector-embeddings-vector",
+      "date": "2026-12-21",
+      "topic": "RAG",
+      "note": "Document loaders, recursive text splitting, encoder models and visualising high-dimensional vectors."
+    },
+    {
+      "title": "Understanding RAG, vector embeddings and semantic search",
+      "url": "https://cytor.substack.com/p/week-5-day-1-understanding-rag-vector",
+      "date": "2026-12-21",
+      "topic": "RAG",
+      "note": "What RAG solves, why keyword lookup is not enough, and how encoder models differ from generators."
+    },
+    {
+      "title": "LLM benchmarks, model evaluation and choosing the right model",
+      "url": "https://cytor.substack.com/p/day-15-20-understanding-llm-benchmarks",
+      "date": "2026-12-14",
+      "topic": "Open models",
+      "note": "Benchmarks and their limits, contamination, leaderboards, and choosing a model for a business task."
+    },
+    {
+      "title": "Quantization, NF4 and the LLaMA transformer architecture",
+      "url": "https://cytor.substack.com/p/day-14-understanding-quantization",
+      "date": "2026-12-05",
+      "topic": "Open models",
+      "note": "Loading models in 4-bit NF4 with PyTorch and Transformers, then attention, RoPE and the MLP layers inside LLaMA."
+    },
+    {
+      "title": "Tokenizers, token IDs and chat templates",
+      "url": "https://cytor.substack.com/p/day-13-understanding-tokenizers-token",
+      "date": "2026-12-02",
+      "topic": "Open models",
+      "note": "How text reaches an LLM: encode, decode, special tokens, chat templates, base and instruct models."
+    },
+    {
+      "title": "Exploring Hugging Face pipelines",
+      "url": "https://cytor.substack.com/p/day-12-exploring-hugging-face-pipelines",
+      "date": "2026-12-02",
+      "topic": "Open models",
+      "note": "Sentiment, entity recognition, summarization, translation, image and audio generation with pipelines."
+    },
+    {
+      "title": "Hugging Face, Google Colab and open-source models",
+      "url": "https://cytor.substack.com/p/day-11-understanding-hugging-face",
+      "date": "2026-12-01",
+      "topic": "Open models",
+      "note": "Ollama compared with Transformers, GPUs on Colab, and transformers compared with diffusion models."
+    },
+    {
+      "title": "Tools, tool calling, AI agents and multimodal assistants",
+      "url": "https://cytor.substack.com/p/day-10-understanding-tools-tool-calling",
+      "date": "2026-11-30",
+      "topic": "Agents",
+      "note": "What a tool is, the full tool-calling flow, and what changes on the way from chatbot to agent."
+    },
+    {
+      "title": "Tool calling and building functional AI assistants",
+      "url": "https://cytor.substack.com/p/week-2-day-4-understanding-tool-calling",
+      "date": "2026-11-29",
+      "topic": "Agents",
+      "note": "The agentic loop, multiple tool calls and an airline assistant backed by SQLite."
+    },
+    {
+      "title": "Building chatbots and the foundations of RAG",
+      "url": "https://cytor.substack.com/p/week-2-day-3-of-ai-engineering-building",
+      "date": "2026-11-27",
+      "topic": "LLM apps",
+      "note": "System prompts, conversation history, a first look at RAG and an example from cybersecurity."
+    },
+    {
+      "title": "Building AI applications with Gradio, APIs and Python generators",
+      "url": "https://cytor.substack.com/p/day-7-building-ai-applications-with",
+      "date": "2026-11-26",
+      "topic": "LLM apps",
+      "note": "Gradio interfaces, callbacks, streaming with yield, and Chat Completions compared with Responses."
+    },
+    {
+      "title": "Frontier models, reasoning, API routers and prompt caching",
+      "url": "https://cytor.substack.com/p/day-6-frontier-models-reasoning-api",
+      "date": "2026-11-24",
+      "topic": "LLM apps",
+      "note": "Connecting several providers, routers and abstraction layers, prompt caching and hallucinations."
+    },
+    {
+      "title": "Inference, prompt engineering and JSON outputs",
+      "url": "https://cytor.substack.com/p/day-5-inference-prompt-engineering",
+      "date": "2026-11-23",
+      "topic": "LLM apps",
+      "note": "One-shot and multi-shot prompting, structured JSON output, streaming and a brochure generator."
+    },
+    {
+      "title": "Transformers, tokens, context windows, memory and API costs",
+      "url": "https://cytor.substack.com/p/day-4-of-ai-engineering-understanding",
+      "date": "2026-11-22",
+      "topic": "LLM apps",
+      "note": "Attention, parameters, mixture of experts, tokenization, the illusion of memory and what calls cost."
+    }
+  ],
+  "projects": [
+    {
+      "title": "RAG knowledge worker",
+      "slug": "rag-knowledge-worker",
+      "short": "Answers questions about a company from its own documents, and shows how well it does on 150 test questions.",
+      "intro": "A question-answering assistant for a sample insurance company. Instead of guessing, it finds the right passages in the company’s documents and answers from those. I built it twice: a LangChain baseline first, then an advanced version that lets a model prepare, search and rank the text.",
+      "image": "/creatures/owl.svg",
+      "beast": "The Archive Owlmoth",
+      "habit": "Fetches twenty scrolls, keeps the best ten.",
+      "alt": "Owl with moth wings carrying a scroll",
+      "links": [
+        {
+          "label": "View the RAG code",
+          "url": "https://github.com/cytormod/AI_Engineering_Projects/tree/main/1st%20Proj/llm_engineering_self/Week5"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Feeds on",
+          "text": "76 documents, split into 413 chunks and embedded as 384-dimension vectors in the baseline"
+        },
+        {
+          "label": "Tested by",
+          "text": "MRR, nDCG and keyword coverage over 150 questions, plus an LLM judge for accuracy, completeness and relevance"
+        },
+        {
+          "label": "Made with",
+          "text": "LangChain, Chroma, Hugging Face embeddings, Gemini, Pydantic, Tenacity, Gradio"
+        }
+      ],
+      "steps": [
+        {
+          "label": "Split the documents",
+          "text": "In the advanced version a model divides each document into overlapping chunks and writes a headline and summary for each one. Pydantic checks that the reply has the right shape."
+        },
+        {
+          "label": "Store the vectors",
+          "text": "Headline, summary and original text are embedded together and saved in Chroma."
+        },
+        {
+          "label": "Rewrite the question",
+          "text": "The chat history is folded into one short, specific query, so “what does he do?” still finds the right person."
+        },
+        {
+          "label": "Search twice",
+          "text": "It searches with both the original and the rewritten question, 20 candidates each, and merges the results."
+        },
+        {
+          "label": "Re-rank and answer",
+          "text": "A model orders the candidates by relevance. The best ten become the context for the answer, and the assistant says so when it doesn’t know."
+        }
+      ],
+      "note": "Three workers prepare documents in parallel. When the API limits the rate, each call waits and retries, from 10 seconds up to 4 minutes.",
+      "skills": [
+        "LangChain",
+        "Chroma",
+        "Vector embeddings",
+        "Semantic search",
+        "Chunking",
+        "Query rewriting",
+        "Re-ranking",
+        "MRR and nDCG",
+        "LLM-as-a-judge",
+        "Prompt engineering",
+        "Structured outputs",
+        "Gradio",
+        "Gemini API",
+        "Hugging Face",
+        "Python"
+      ],
+      "reading": [
+        "https://cytor.substack.com/p/week-5-day-5-part-1-advanced-rag",
+        "https://cytor.substack.com/p/week-5-day-4-evaluating-rag-systems",
+        "https://cytor.substack.com/p/week-5-day-3-building-a-complete"
+      ]
+    },
+    {
+      "title": "Product price dataset",
+      "slug": "product-price-dataset",
+      "short": "820,000 cleaned product records, published on Hugging Face to train a price prediction model.",
+      "intro": "The training data for a model that estimates a price from a product description. I parsed, cleaned and deduplicated Amazon product data in the automotive and electronics categories, then sampled it and published the result for anyone to use.",
+      "image": "/creatures/wyrm.svg",
+      "beast": "The Ledger Wyrm",
+      "habit": "Knows the price of everything in its hoard.",
+      "alt": "Green dragon coiled on a pile of gold coins",
+      "links": [
+        {
+          "label": "Open the dataset",
+          "url": "https://huggingface.co/datasets/cytor/Automotive_Electronics"
+        },
+        {
+          "label": "View the cleaning code",
+          "url": "https://github.com/cytormod/AI_Engineering_Projects/tree/main/1st%20Proj/llm_engineering_self/Week6"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Hoard",
+          "text": "1.4 million unique products, sampled to 820,000"
+        },
+        {
+          "label": "Split",
+          "text": "800,000 training, 10,000 validation and 10,000 test rows"
+        },
+        {
+          "label": "Made with",
+          "text": "Python, Hugging Face Datasets, Pydantic, LiteLLM, Groq batch jobs"
+        },
+        {
+          "label": "Next",
+          "text": "Training and fine-tuning the price model, in progress"
+        }
+      ],
+      "steps": [
+        {
+          "label": "Filter",
+          "text": "Keep products priced between $0.50 and $999.49 that have at least 600 characters of useful text."
+        },
+        {
+          "label": "Scrub",
+          "text": "Remove part numbers, sales ranks, battery notes and long product codes, which a model could memorise instead of learning what things cost."
+        },
+        {
+          "label": "Deduplicate",
+          "text": "Drop repeated products, which leaves 1.4 million."
+        },
+        {
+          "label": "Sample and split",
+          "text": "Draw 820,000 rows and divide them into training, validation and test sets."
+        },
+        {
+          "label": "Publish",
+          "text": "Push the three splits to the Hugging Face Hub."
+        }
+      ],
+      "note": "I also wrote batch jobs that ask an open-weight model on Groq for a short, uniform description of each product, 1,000 products per batch.",
+      "skills": [
+        "Dataset curation",
+        "Hugging Face Hub",
+        "Hugging Face",
+        "LiteLLM",
+        "Prompt engineering",
+        "Fine-tuning (learning)",
+        "Python"
+      ],
+      "reading": [
+        "https://cytor.substack.com/p/day-11-understanding-hugging-face",
+        "https://cytor.substack.com/p/day-15-20-understanding-llm-benchmarks"
+      ]
+    },
+    {
+      "title": "Multimodal airline assistant",
+      "slug": "airline-assistant",
+      "short": "A support agent that looks up fares, paints the destination and reads its answer aloud.",
+      "intro": "A customer support assistant for an invented airline. It decides for itself when it needs real data, fetches it from a database, and answers with text, speech and a picture.",
+      "image": "/creatures/bird.svg",
+      "beast": "The Storm Courier",
+      "habit": "Leaves with a question, returns with a fare.",
+      "alt": "Blue bird with lightning and a sealed letter",
+      "links": [
+        {
+          "label": "View the assistant code",
+          "url": "https://github.com/cytormod/AI_Engineering_Projects/tree/main/1st%20Proj/llm_engineering_self/Week2"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Habits",
+          "text": "Tool calling, several calls per turn, image and speech generation"
+        },
+        {
+          "label": "Made with",
+          "text": "Gemini, SQLite, Gradio Blocks, Python"
+        }
+      ],
+      "steps": [
+        {
+          "label": "Listen",
+          "text": "The model reads the message together with a description of the one tool it may use: a ticket price lookup."
+        },
+        {
+          "label": "Call the tool",
+          "text": "If a price is needed, it asks for the lookup. Python runs the SQLite query and hands back the result."
+        },
+        {
+          "label": "Repeat until done",
+          "text": "The loop continues while the model keeps asking for tools, so one message can cover several cities."
+        },
+        {
+          "label": "Answer three ways",
+          "text": "The reply appears in the chat, a speech model reads it aloud, and an image model paints the destination."
+        }
+      ],
+      "note": "If a city isn’t in the database, the tool says there is no price, so the assistant has nothing to invent.",
+      "skills": [
+        "Tool calling",
+        "AI agents",
+        "Prompt engineering",
+        "Gradio",
+        "Gemini API",
+        "SQL",
+        "Python"
+      ],
+      "reading": [
+        "https://cytor.substack.com/p/day-10-understanding-tools-tool-calling",
+        "https://cytor.substack.com/p/week-2-day-4-understanding-tool-calling"
+      ]
+    },
+    {
+      "title": "Python to C++ and Rust porter",
+      "slug": "python-porter",
+      "short": "Rewrites slow Python as C++ or Rust, then compiles and runs it to compare models.",
+      "intro": "Paste some Python, choose a model, and get equivalent C++ or Rust that has been compiled and run. I used it to compare hosted frontier models with open ones on the same task.",
+      "image": "/creatures/newt.svg",
+      "beast": "The Turnskin Newt",
+      "habit": "Enters as Python, leaves as something faster.",
+      "alt": "Newt changing from smooth green to spiked orange",
+      "links": [
+        {
+          "label": "View the porter code",
+          "url": "https://github.com/cytormod/AI_Engineering_Projects/tree/main/1st%20Proj/llm_engineering_self/Week4"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Compared",
+          "text": "Hosted models, and local ones such as Qwen 2.5 Coder, DeepSeek Coder and gpt-oss"
+        },
+        {
+          "label": "Made with",
+          "text": "OpenAI-compatible APIs, Ollama, OpenRouter, Clang, Gradio"
+        }
+      ],
+      "steps": [
+        {
+          "label": "Describe the machine",
+          "text": "The prompt includes details of the computer, so the model can write code that suits it."
+        },
+        {
+          "label": "Port the code",
+          "text": "The chosen model must return only code that prints exactly what the Python prints."
+        },
+        {
+          "label": "Compile",
+          "text": "The result is saved to a file and built with full optimisation."
+        },
+        {
+          "label": "Compare",
+          "text": "Both versions run from the same screen, and compiler errors are shown when a model gets it wrong."
+        }
+      ],
+      "note": "All nine models sit behind the same client interface, so switching between a hosted and a local one is a single dropdown.",
+      "skills": [
+        "Prompt engineering",
+        "Gradio",
+        "Ollama",
+        "OpenRouter",
+        "OpenAI API",
+        "Python"
+      ],
+      "reading": [
+        "https://cytor.substack.com/p/day-15-20-understanding-llm-benchmarks",
+        "https://cytor.substack.com/p/day-6-frontier-models-reasoning-api"
+      ]
+    },
+    {
+      "title": "Meeting minutes creator",
+      "slug": "meeting-minutes",
+      "short": "Turns a recording of a council meeting into minutes with owners for each action.",
+      "intro": "Give it an audio recording and it writes the minutes: who attended, what was discussed, the takeaways and who does what next. It uses open models that can run on modest hardware.",
+      "image": "/creatures/hare.svg",
+      "beast": "The Listening Hare",
+      "habit": "Misses nothing said in committee.",
+      "alt": "Hare with enormous ears hearing sound waves",
+      "links": [],
+      "facts": [
+        {
+          "label": "Habits",
+          "text": "Whisper for speech, then Llama 3.2 3B loaded in 4-bit NF4 quantization"
+        },
+        {
+          "label": "Made with",
+          "text": "Hugging Face Transformers, PyTorch, bitsandbytes"
+        },
+        {
+          "label": "Tried on",
+          "text": "An extract from a Denver City Council meeting"
+        }
+      ],
+      "steps": [
+        {
+          "label": "Transcribe",
+          "text": "Whisper turns the recording into text. I also tried Gemini on the same audio to compare the two."
+        },
+        {
+          "label": "Shrink the model",
+          "text": "Llama 3.2 3B is loaded with 4-bit weights, so it needs far less memory."
+        },
+        {
+          "label": "Write the minutes",
+          "text": "The model produces a summary, discussion points, takeaways and action items with owners."
+        }
+      ],
+      "note": "",
+      "skills": [
+        "Transformers",
+        "PyTorch",
+        "Tokenizers",
+        "4-bit quantization",
+        "Hugging Face",
+        "Prompt engineering",
+        "Python"
+      ],
+      "reading": [
+        "https://cytor.substack.com/p/day-14-understanding-quantization",
+        "https://cytor.substack.com/p/day-12-exploring-hugging-face-pipelines",
+        "https://cytor.substack.com/p/day-13-understanding-tokenizers-token"
+      ]
+    },
+    {
+      "title": "Multi-model technical assistant",
+      "slug": "multi-model-assistant",
+      "short": "One chat for technical questions, answered by a hosted, routed or local model.",
+      "intro": "A technical question-and-answer app with a switch between Gemini, a free model through OpenRouter and Llama running on my own machine. You can type or speak, and have the answer read back.",
+      "image": "/creatures/three.svg",
+      "beast": "The Three-Voiced Serpent",
+      "habit": "Ask once, choose who answers.",
+      "alt": "Serpent with three differently coloured heads",
+      "links": [],
+      "facts": [
+        {
+          "label": "Voices",
+          "text": "Gemini, OpenRouter and Ollama"
+        },
+        {
+          "label": "Tested by",
+          "text": "Automated tests for the tool, malformed tool requests, streaming and chat history"
+        },
+        {
+          "label": "Made with",
+          "text": "Python, Gradio, tool calling, speech input and output"
+        }
+      ],
+      "steps": [
+        {
+          "label": "Ask",
+          "text": "Type a question or record one, and choose which model should answer."
+        },
+        {
+          "label": "Stream",
+          "text": "The answer appears word by word as the model writes it."
+        },
+        {
+          "label": "Check the tools",
+          "text": "If the model asks for a tool, the request is validated before anything runs, then the answer carries on."
+        },
+        {
+          "label": "Speak",
+          "text": "If you want, the finished answer is read aloud."
+        }
+      ],
+      "note": "",
+      "skills": [
+        "Tool calling",
+        "Streaming",
+        "Prompt engineering",
+        "Gradio",
+        "OpenRouter",
+        "Ollama",
+        "Gemini API",
+        "Python"
+      ],
+      "reading": [
+        "https://cytor.substack.com/p/day-7-building-ai-applications-with",
+        "https://cytor.substack.com/p/day-6-frontier-models-reasoning-api"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Developer",
+      "at": "nextbike GmbH",
+      "start": "2025-03",
+      "when": "March 2025 to November 2026",
+      "place": {
+        "name": "Leipzig, Germany",
+        "lat": 51.3397,
+        "lng": 12.3731
+      },
+      "points": [
+        "Implemented around 500 rates and tariffs for brands and partners in several European countries.",
+        "Automated changes to tens of thousands of customer records with scripts and SQL, and analysed the data in Grafana.",
+        "Developed PHP software and shipped features to users through a beta environment.",
+        "Contributed to a team project integrating MISP threat intelligence into the architecture.",
+        "Managed the scheduled cron jobs."
+      ],
+      "skills": [
+        "PHP",
+        "SQL",
+        "Grafana",
+        "MISP",
+        "Cron jobs"
+      ]
+    },
+    {
+      "role": "Software Developer",
+      "at": "CIFS-CODE",
+      "start": "2023-03",
+      "when": "March 2023 to May 2024",
+      "place": {
+        "name": "Surat, India",
+        "lat": 21.1702,
+        "lng": 72.8311
+      },
+      "points": [
+        "Full-stack development with a focus on secure authentication flows.",
+        "Owned API integration end to end, connecting front-end components with back-end services."
+      ],
+      "skills": [
+        "API integration",
+        "Authentication flows"
+      ]
+    },
+    {
+      "role": "Software Developer",
+      "at": "Trigger-Solution",
+      "start": "2020-08",
+      "when": "August 2020 to March 2022",
+      "place": {
+        "name": "Novocherkassk, Russia",
+        "lat": 47.4207,
+        "lng": 40.0939
+      },
+      "points": [
+        "Lead developer across the full product lifecycle, mainly for US-based B2B clients.",
+        "Built and maintained a shared component package that cut repeated work across projects.",
+        "Managed client relationships and requirements."
+      ],
+      "skills": [
+        "JavaScript"
+      ]
+    },
+    {
+      "role": "Freelance English tutor",
+      "at": "",
+      "start": "2020-12",
+      "when": "December 2020 to February 2022, students aged 10 to 30",
+      "place": {
+        "name": "Novocherkassk, Russia",
+        "lat": 47.4207,
+        "lng": 40.0939
+      },
+      "points": [],
+      "skills": []
+    }
+  ],
+  "education": [
+    {
+      "role": "MSc Artificial Intelligence",
+      "at": "BTU Cottbus-Senftenberg",
+      "start": "2024-10",
+      "when": "2024/25 to present",
+      "place": {
+        "name": "Cottbus, Germany",
+        "lat": 51.7567,
+        "lng": 14.3357
+      },
+      "points": [
+        "Alongside the degree: RAG, LLM applications and open models, written up in public articles.",
+        "Published an 820,000-row dataset on Hugging Face."
+      ],
+      "skills": []
+    },
+    {
+      "role": "BSc Computer Science and Engineering",
+      "at": "Platov South-Russian State Polytechnic University",
+      "start": "2019-09",
+      "when": "2019 to 2023",
+      "place": {
+        "name": "Novocherkassk, Russia",
+        "lat": 47.4207,
+        "lng": 40.0939
+      },
+      "points": [],
+      "skills": []
+    }
+  ],
+  "skills": [
+    {
+      "title": "Retrieval and RAG",
+      "note": "Finding the right page before answering",
+      "size": "Half",
+      "skills": [
+        {
+          "name": "LangChain",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/week-5-day-3-building-a-complete"
+          ]
+        },
+        {
+          "name": "Chroma",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Vector embeddings",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/week-5-day-2-vector-embeddings-vector"
+          ]
+        },
+        {
+          "name": "Semantic search",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/week-5-day-1-understanding-rag-vector"
+          ]
+        },
+        {
+          "name": "Chunking",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/week-5-day-5-part-1-advanced-rag"
+          ]
+        },
+        {
+          "name": "Query rewriting",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Re-ranking",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/week-5-day-5-part-2-advanced-rag"
+          ]
+        },
+        {
+          "name": "MRR and nDCG",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/week-5-day-4-evaluating-rag-systems"
+          ]
+        },
+        {
+          "name": "LLM-as-a-judge",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/week-5-day-4-evaluating-rag-systems"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "LLM applications",
+      "note": "Models that do something useful",
+      "size": "Half",
+      "skills": [
+        {
+          "name": "Prompt engineering",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Tool calling",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/day-10-understanding-tools-tool-calling"
+          ]
+        },
+        {
+          "name": "AI agents",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/week-2-day-4-understanding-tool-calling"
+          ]
+        },
+        {
+          "name": "Structured outputs",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/day-5-inference-prompt-engineering"
+          ]
+        },
+        {
+          "name": "Streaming",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Prompt caching",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/day-6-frontier-models-reasoning-api"
+          ]
+        },
+        {
+          "name": "Gradio",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/day-7-building-ai-applications-with"
+          ]
+        },
+        {
+          "name": "LiteLLM",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "OpenRouter",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Gemini API",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "OpenAI API",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/day-7-building-ai-applications-with"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open models",
+      "note": "Raised at home",
+      "size": "Third",
+      "skills": [
+        {
+          "name": "Hugging Face",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/day-12-exploring-hugging-face-pipelines"
+          ]
+        },
+        {
+          "name": "Transformers",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/day-14-understanding-quantization"
+          ]
+        },
+        {
+          "name": "PyTorch",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Ollama",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Tokenizers",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/day-13-understanding-tokenizers-token"
+          ]
+        },
+        {
+          "name": "4-bit quantization",
+          "paid": false,
+          "reading": [
+            "https://cytor.substack.com/p/day-14-understanding-quantization"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data and training",
+      "note": "Fine-tuning is the current study",
+      "size": "Third",
+      "skills": [
+        {
+          "name": "SQL",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Grafana",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Dataset curation",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Hugging Face Hub",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Pandas",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Fine-tuning (learning)",
+          "paid": false,
+          "reading": []
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "note": "Handle with gloves",
+      "size": "Third",
+      "skills": [
+        {
+          "name": "MISP",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Falco",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Sysdig",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "OWASP ZAP",
+          "paid": false,
+          "reading": []
+        },
+        {
+          "name": "Wireshark",
+          "paid": false,
+          "reading": []
+        }
+      ]
+    },
+    {
+      "title": "Software development",
+      "note": "Three-plus years in the wild",
+      "size": "Full width",
+      "skills": [
+        {
+          "name": "PHP",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Python",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "JavaScript",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Node.js",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "React",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "API integration",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Authentication flows",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "MySQL",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "PostgreSQL",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Cron jobs",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Git and GitHub",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Jira",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Postman",
+          "paid": true,
+          "reading": []
+        },
+        {
+          "name": "Miro",
+          "paid": true,
+          "reading": []
+        }
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "level": "C2"
+    },
+    {
+      "name": "Russian",
+      "level": "C1"
+    },
+    {
+      "name": "German",
+      "level": "A1, working towards B1"
+    }
+  ],
+  "answers": [
+    {
+      "title": "Evaluating RAG",
+      "text": "Retrieval is measured with MRR, nDCG and keyword coverage over 150 test questions. Answers are scored by an LLM judge for accuracy, completeness and relevance.",
+      "url": "/projects/rag-knowledge-worker"
+    },
+    {
+      "title": "Advanced retrieval",
+      "text": "The advanced RAG version rewrites the question, retrieves 20 candidates, then an LLM re-ranks them and keeps the best 10. Rate limits are handled with Tenacity retries.",
+      "url": "/projects/rag-knowledge-worker"
+    },
+    {
+      "title": "Model training",
+      "text": "The dataset is ready for training a price prediction model. Model training and fine-tuning are the current step, so no trained model has been published yet.",
+      "url": "/projects/product-price-dataset"
+    },
+    {
+      "title": "Security experience",
+      "text": "Contributed to a team project integrating MISP threat intelligence at nextbike. Also knows Falco, Sysdig, OWASP ZAP and Wireshark for security work.",
+      "url": "/skills"
+    }
+  ]
+}

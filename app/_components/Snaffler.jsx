@@ -37,7 +37,7 @@ export default function Snaffler({ ref, onCatch }) {
   }, []);
 
   // Each page starts afresh, so it never stays behind something that is gone.
-  useEffect(() => { const m = my.current; setAct(null); next(4000); return () => clearTimeout(m.timer); }, [path, next]);
+  useEffect(() => { const m = my.current; setAct(null); clearTimeout(m.timer); if (!path.startsWith('/admin')) next(4000); return () => clearTimeout(m.timer); }, [path, next]);
 
   useEffect(() => {
     const move = e => { mouse.current = e.pointerType === 'mouse' ? { x: e.clientX, y: e.clientY } : null; };

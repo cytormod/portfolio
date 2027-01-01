@@ -1,8 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Plate from '../../_components/Plate';
-import { projects } from '../../_lib/projects';
-import { bySlug } from '../../_lib/articles';
+import { byUrl, projects } from '../../_lib/site';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => projects.map(({ slug }) => ({ slug }));
@@ -17,7 +16,7 @@ export default async function Project({ params }) {
   const { slug } = await params;
   const i = projects.findIndex(x => x.slug === slug);
   if (i < 0) notFound();
-  const p = projects[i], next = projects[(i + 1) % projects.length];
+  const p = projects[i], next = projects[(i + 1) % projects.length], reading = p.reading.map(byUrl).filter(Boolean);
   return (
     <article className="band parchment entry"><div className="in">
       <p className="back"><Link href="/projects">All projects</Link></p>
@@ -26,17 +25,17 @@ export default async function Project({ params }) {
         <div className="right">
           <h1>{p.title}</h1>
           <p className="intro">{p.intro}</p>
-          <dl>{p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
-          {p.code
-            ? <p className="acts"><a className="btn ink" href={p.code}>{p.codeLabel}</a>{p.more && <a className="btn line" href={p.more[0]}>{p.more[1]}</a>}</p>
+          <dl>{p.facts.map(({ label: k, text: v }) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+          {p.links.length
+            ? <p className="acts">{p.links.map((l, n) => <a key={l.url} className={n ? 'btn line' : 'btn ink'} href={l.url}>{l.label}</a>)}</p>
             : <p className="nocode">The finished code for this one isn’t on GitHub yet. <Link href="/contact">Ask me</Link> if you’d like to see it.</p>}
 
-          <h2>How it works</h2>
-          <ol className="steps">{p.steps.map(([t, d]) => <li key={t}><h3>{t}</h3><p>{d}</p></li>)}</ol>
+          {p.steps.length > 0 && <h2>How it works</h2>}
+          <ol className="steps">{p.steps.map(({ label: t, text: d }) => <li key={t}><h3>{t}</h3><p>{d}</p></li>)}</ol>
           {p.note && <p className="aside">{p.note}</p>}
 
-          <h2>What I wrote about it</h2>
-          <ul className="reading">{p.reading.map(bySlug).map(a => <li key={a.slug}><a href={a.url}>{a.title}</a></li>)}</ul>
+          {reading.length > 0 && <><h2>What I wrote about it</h2>
+          <ul className="reading">{reading.map(a => <li key={a.url}><a href={a.url}>{a.title}</a></li>)}</ul></>}
         </div>
       </div>
       <p className="onward">Next in the guide: <Link href={`/projects/${next.slug}`}>{next.title}</Link></p>
